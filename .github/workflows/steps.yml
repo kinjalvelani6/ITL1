@@ -1,0 +1,20 @@
+name: Sample Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print message
+        run: echo "GitHub Actions workflow is working!"
+
+      - name: List files
+        run: ls -la
